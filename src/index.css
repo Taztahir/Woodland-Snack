@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Outfit", sans-serif;
+
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-medium: var(--primary-medium);
+  --color-primary-light: var(--primary-light);
+  --color-accent-red: var(--accent-red);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-bg-cream: var(--bg-cream);
+  --color-bg-card: var(--bg-card);
+  --color-bg-teal-card: var(--bg-teal-card);
+  --color-text-dark: var(--text-dark);
+  --color-text-muted: var(--text-muted);
+}
+
+:root {
+  --primary-dark: #1b535b;
+  --primary-medium: #2a7c88;
+  --primary-light: #5ba3ad;
+  --accent-red: #cc3f36;
+  --accent-yellow: #f8c325;
+  --bg-cream: #f6f3eb;
+  /* organic off-white/cream background */
+  --bg-card: #fdfcf9;
+  /* lighter card background */
+  --bg-teal-card: #206d75;
+  --text-dark: #221f1d;
+  --text-muted: #5e5953;
+  --font-sans: "Outfit", sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
+:root.dark {
+  --primary-dark: #10343a;
+  --primary-medium: #1b535b;
+  --primary-light: #2a7c88;
+  --accent-red: #9e2a22;
+  --accent-yellow: #d8a211;
+  --bg-cream: #141615;
+  /* dark organic slate */
+  --bg-card: #1d201f;
+  /* slightly lighter card background in dark mode */
+  --bg-teal-card: #154c52;
+  --text-dark: #f6f3eb;
+  --text-muted: #afaaa5;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* 8px Grid System Helpers */
+/* Tailwind spacing is already an 8px grid at scale: 1 = 4px, 2 = 8px, 4 = 16px, 6 = 24px, 8 = 32px, 12 = 48px, etc. */
+/* We will strictly utilize these classes to maintain spacing consistency. */
+
+/* Brush stroke mask or styles to recreate the organic paint-brushed borders shown in the mock-up */
+.brush-border {
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+}
+
+.brush-card-1 {
+  border-radius: 4% 96% 6% 94% / 94% 5% 95% 6%;
+}
+
+.brush-card-2 {
+  border-radius: 96% 4% 94% 6% / 5% 94% 6% 95%;
+}
+
+.brush-card-3 {
+  border-radius: 7% 93% 12% 88% / 88% 12% 90% 10%;
+}
+
+.brush-hero-bg {
+  border-radius: 3% 97% 5% 95% / 96% 4% 96% 4%;
+}
+
+/* Custom scrollbar to match the design */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-medium);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+/* Accessible animations */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
