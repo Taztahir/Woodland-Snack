@@ -17,7 +17,7 @@ export default function Navbar({ cartCount, onCartClick, theme, toggleTheme, onO
   return (
     <header className="sticky top-0 z-40 bg-bg-cream/90 backdrop-blur-md border-b border-primary-medium/10 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex justify-between items-center">
-        
+
         {/* Left: Logo */}
         <a id="navbar-logo" href="#hero" className="flex items-center gap-1.5 sm:gap-2 group text-primary-dark dark:text-primary-light flex-shrink-0">
           <motion.div
@@ -27,7 +27,7 @@ export default function Navbar({ cartCount, onCartClick, theme, toggleTheme, onO
             <Leaf className="w-6 h-6 sm:w-8 h-8 fill-primary-medium stroke-primary-dark dark:stroke-primary-light text-primary-medium" />
           </motion.div>
           <span className="font-serif font-extrabold text-lg sm:text-2xl tracking-tight whitespace-nowrap">
-            Woodland <span className="text-primary-medium font-sans font-medium">Cloves</span>
+            Zayd <span className="text-primary-medium font-sans font-medium">Cloves</span>
           </span>
         </a>
 
